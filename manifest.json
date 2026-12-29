@@ -1,18 +1,18 @@
 {
   "schema": "m5-ota/v1",
-  "version": "2.8.3",
-  "size": 1793856,
-  "sha256": "e8037c115d4c81134f8ee6bdcca5ca48a8968d47048abb19a40f522a5abad189",
-  "notes": "Align OTA and memory toolbar buttons + GitHub OTA v2.8.3",
+  "version": "2.8.4",
+  "size": 1794048,
+  "sha256": "ea66f32bc1db08d6a3e5adce368e5a54a1ae9a9253f847f3c6d1a13ea4e617a3",
+  "notes": "Fix OTA HEAD redirect, 32KB manifest limit, safe profile name truncation",
   "firmwares": [
     {
       "id": "workbench",
       "name": "EEPROM / 感測工作台",
-      "version": "2.8.3",
-      "size": 1793856,
-      "sha256": "e8037c115d4c81134f8ee6bdcca5ca48a8968d47048abb19a40f522a5abad189",
-      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.3/firmware.bin",
-      "notes": "Align OTA and memory toolbar buttons + GitHub OTA v2.8.3"
+      "version": "2.8.4",
+      "size": 1794048,
+      "sha256": "ea66f32bc1db08d6a3e5adce368e5a54a1ae9a9253f847f3c6d1a13ea4e617a3",
+      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.4/firmware.bin",
+      "notes": "Fix OTA HEAD redirect, 32KB manifest limit, safe profile name truncation"
     },
     {
       "id": "air-mouse",
