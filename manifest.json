@@ -12,7 +12,25 @@
       "size": 1794048,
       "sha256": "ea66f32bc1db08d6a3e5adce368e5a54a1ae9a9253f847f3c6d1a13ea4e617a3",
       "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.4/firmware.bin",
-      "notes": "Fix OTA HEAD redirect, 32KB manifest limit, safe profile name truncation"
+      "notes": "Fix OTA HEAD redirect, 32KB manifest limit, safe profile name truncation",
+      "summary": "整合 ATE 測試板 EEPROM/NOR 讀寫備份、溫濕度/熱像儀感測、加密貨幣行情與 USB 隨插即用網頁工作台（192.168.7.1）。",
+      "features": [
+        "93000 平台（I²C）：支援 AT24C64（8 KiB）與 M24C04（512 B）讀取、比對、雙次健康檢查與安全寫入",
+        "UltraFLEX 平台（SPI）：支援 25LC256（32 KiB）與 MT25QL128（16 MiB）完整讀取、TDR 走線分析、備份與寫入",
+        "感測與附加模式：HDC2080 溫濕度、MLX90640 PCB 熱像儀、LCD 加密貨幣行情看板",
+        "免安裝驅動 USB 網卡工作台（http://192.168.7.1/）與 GitHub / 本機 .bin OTA 更新"
+      ],
+      "controls": [
+        "長按 BtnB：切換主功能模式（93000 EEPROM / UltraFLEX SPI / NOR / 感測器 / 熱像儀 / 行情）",
+        "短按 BtnB：切換目前模式內的子頁（WIFI / DUMP / COMPARE / WRITE / FILES / HEALTH）",
+        "短按 BtnA：執行目前頁面動作（在 93000 WIFI 頁短按可切換 AT24C64 ⇄ M24C04）",
+        "長按 BtnA：在 WIFI 頁開啟／關閉區網 Wi-Fi；在寫入頁確認燒錄"
+      ],
+      "guide": [
+        "1. 以 USB-C 接上電腦，瀏覽器開啟 http://192.168.7.1/ 即可使用完整圖形化工作台。",
+        "2. 寫入任何 EEPROM / NOR 前會自動強制先讀取並備份原始晶片資料，防止誤覆蓋。",
+        "3. 欲使用 Wi-Fi OTA 更新，請先於工作台「區網 Wi-Fi 設定」連上可存取網際網路的 Wi-Fi。"
+      ]
     },
     {
       "id": "air-mouse",
@@ -21,7 +39,25 @@
       "size": 779536,
       "sha256": "bb34677130f5046a46026f3497c4fd205738e849fedcccb9a9fc8e30e96b2c7f",
       "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.3/air-mouse.bin",
-      "notes": "battery-v4: Deep Sleep (3m unpaired / 10m idle, BtnA wake), 60-120s diff-only battery notify, 100-200ms adv, 3s mode peek"
+      "notes": "battery-v4: Deep Sleep (3m unpaired / 10m idle, BtnA wake), 60-120s diff-only battery notify, 100-200ms adv, 3s mode peek",
+      "summary": "將 M5Stick S3 變成手機（iPhone/Android）與電腦通用的低功耗藍牙滑鼠與翻頁遙控器（藍牙名稱：M5 Air Mouse）。",
+      "features": [
+        "雙模式切換：捲動翻頁模式（刷短影音／電子書／簡報）與 BMI270 陀螺儀空中飛鼠模式",
+        "超省電架構（battery-v4）：降頻 80 MHz、捲動模式自動關閉 IMU、15 秒自動熄屏、BLE 省電廣播與變動式電量推播",
+        "電池自動深度休眠（Deep Sleep < 0.1 mA）：未連線 3 分鐘或閒置 10 分鐘自動深睡，按 BtnA 秒醒重連（插 USB 時不休眠）"
+      ],
+      "controls": [
+        "BtnA 短按：往下捲（捲動模式）／滑鼠左鍵（飛鼠模式）／深睡時喚醒",
+        "BtnB 短按：往上捲（捲動模式）／滑鼠右鍵（飛鼠模式）",
+        "BtnA 雙擊：手動切換螢幕開／關（熄屏狀態下仍可操作遙控）",
+        "BtnA 長按 0.8 秒：切換「捲動模式 ⇄ 空中飛鼠」（熄屏切換會自動亮屏 3 秒提示）",
+        "BtnB 長按 3 秒：清除藍牙配對並重新開機（更換手機／電腦時使用）"
+      ],
+      "guide": [
+        "1. 開機後在手機或電腦藍牙設定搜尋並配對「M5 Air Mouse」。",
+        "2. iPhone 使用者請至「設定 → 輔助使用 → 觸控 → 輔助觸控（AssistiveTouch）」開啟游標支援。",
+        "3. 欲切回工作台或其他韌體，插上電腦 USB 直接回到 FAE Tools 本頁一鍵刷寫即可。"
+      ]
     }
   ]
 }
