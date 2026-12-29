@@ -1,0 +1,18 @@
+{
+  "schema": "m5-ota/v1",
+  "version": "2.8.3",
+  "size": 1793312,
+  "sha256": "b2d7858e24690154caf2b56a6fd853dc7d36d0f1783d29cc4f1e0324d0a109db",
+  "notes": "Fast zero-redirect manifest OTA + multi-firmware + M24C04",
+  "firmwares": [
+    {
+      "id": "workbench",
+      "name": "EEPROM / 感測工作台",
+      "version": "2.8.3",
+      "size": 1793312,
+      "sha256": "b2d7858e24690154caf2b56a6fd853dc7d36d0f1783d29cc4f1e0324d0a109db",
+      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.3/firmware.bin",
+      "notes": "Fast zero-redirect manifest OTA + multi-firmware + M24C04"
+    }
+  ]
+}
