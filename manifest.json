@@ -1,18 +1,18 @@
 {
   "schema": "m5-ota/v1",
   "version": "2.8.3",
-  "size": 1793312,
-  "sha256": "b2d7858e24690154caf2b56a6fd853dc7d36d0f1783d29cc4f1e0324d0a109db",
-  "notes": "Fast zero-redirect manifest OTA + multi-firmware + M24C04",
+  "size": 1793808,
+  "sha256": "176e1ab638ca409cd50ae7112d8491be9844c61898fe1e14ccd5fd2a1d953840",
+  "notes": "Fix gh-ota stack overflow + PSRAM offload + fast manifest",
   "firmwares": [
     {
       "id": "workbench",
       "name": "EEPROM / 感測工作台",
       "version": "2.8.3",
-      "size": 1793312,
-      "sha256": "b2d7858e24690154caf2b56a6fd853dc7d36d0f1783d29cc4f1e0324d0a109db",
+      "size": 1793808,
+      "sha256": "176e1ab638ca409cd50ae7112d8491be9844c61898fe1e14ccd5fd2a1d953840",
       "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.3/firmware.bin",
-      "notes": "Fast zero-redirect manifest OTA + multi-firmware + M24C04"
+      "notes": "Fix gh-ota stack overflow + PSRAM offload + fast manifest"
     }
   ]
 }
