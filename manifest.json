@@ -1,18 +1,18 @@
 {
   "schema": "m5-ota/v1",
-  "version": "2.8.8",
-  "size": 1799760,
-  "sha256": "f3f646911059a1fb4727c0ce0e1a2ab37428f30f4d5eb5df9492272a66804ed5",
-  "notes": "Update sensor wiring diagram to ADT7410 SOIC-8 8-pin clip",
+  "version": "2.9.0",
+  "size": 1816640,
+  "sha256": "02c757380aa6cf0e20d349cd74ac352443f2bc6cd986476c836fab22442ab108",
+  "notes": "MLX90640 Thermal v2.9.0: Web live canvas + hover temp + PNG/CSV + hotspot + 800kHz I2C + 8",
   "firmwares": [
     {
       "id": "workbench",
       "name": "EEPROM / 感測工作台",
-      "version": "2.8.8",
-      "size": 1799760,
-      "sha256": "f3f646911059a1fb4727c0ce0e1a2ab37428f30f4d5eb5df9492272a66804ed5",
-      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.8.8/firmware.bin",
-      "notes": "Update sensor wiring diagram to ADT7410 SOIC-8 8-pin clip",
+      "version": "2.9.0",
+      "size": 1816640,
+      "sha256": "02c757380aa6cf0e20d349cd74ac352443f2bc6cd986476c836fab22442ab108",
+      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.9.0/firmware.bin",
+      "notes": "MLX90640 Thermal v2.9.0: Web live canvas + hover temp + PNG/CSV + hotspot + 800kHz I2C + 8",
       "summary": "整合 ATE 測試板 EEPROM/NOR 讀寫備份、溫濕度/熱像儀感測、加密貨幣行情與 USB 隨插即用網頁工作台（192.168.7.1）。",
       "features": [
         "93000 平台（I²C）：支援 AT24C64（8 KiB）與 M24C04（512 B）讀取、比對、雙次健康檢查與安全寫入",
