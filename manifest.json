@@ -1,18 +1,18 @@
 {
   "schema": "m5-ota/v1",
-  "version": "2.9.1",
-  "size": 1820448,
-  "sha256": "dbc618d6cbd4a741795999418f0ea17f87b4e3b9da307ae3fcf5e86050b3b074",
-  "notes": "Add nearby 2.4GHz Wi-Fi SSID scanner (RSSI + encryption) in 192.168.7.1",
+  "version": "2.9.2",
+  "size": 1820464,
+  "sha256": "274bfd1ec841e6dafc0a72e07585615d25c934697cf10841caed46dfc9220bd0",
+  "notes": "Fix network.scan RPC routing outside network.configure block",
   "firmwares": [
     {
       "id": "workbench",
       "name": "EEPROM / 感測工作台",
-      "version": "2.9.1",
-      "size": 1820448,
-      "sha256": "dbc618d6cbd4a741795999418f0ea17f87b4e3b9da307ae3fcf5e86050b3b074",
-      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.9.1/firmware.bin",
-      "notes": "Add nearby 2.4GHz Wi-Fi SSID scanner (RSSI + encryption) in 192.168.7.1",
+      "version": "2.9.2",
+      "size": 1820464,
+      "sha256": "274bfd1ec841e6dafc0a72e07585615d25c934697cf10841caed46dfc9220bd0",
+      "url": "https://github.com/xirtam531/m5stick-s3-ota/releases/download/v2.9.2/firmware.bin",
+      "notes": "Fix network.scan RPC routing outside network.configure block",
       "summary": "整合 ATE 測試板 EEPROM/NOR 讀寫備份、溫濕度/熱像儀感測、加密貨幣行情與 USB 隨插即用網頁工作台（192.168.7.1）。",
       "features": [
         "93000 平台（I²C）：支援 AT24C64（8 KiB）與 M24C04（512 B）讀取、比對、雙次健康檢查與安全寫入",
